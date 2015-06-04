@@ -23,7 +23,7 @@ The window on the left is the editor. Any time you change anything there, you'll
 
 The variables under 'Build Flags' determine what to output. I order to do a laser cut sheet of all the parts, your variables will need to look like this:
 
-```
+```javascript
 build_laser_sheet = 1;
 build_wheel = 0;
 build_top = 0;
@@ -36,7 +36,7 @@ All of the other build variables are for selecting an individual part to generat
 
 Scroll a little farther down in the file until you see the comments for ```kerf``` and ```material_thickness``` - these are the most important things to set in the file as they will vary greatly depending on the type of laser and material you are working with.
 
-```
+```javascript
 // Kerf is the amount of space removed by a cutting tool. I use it
 // here to describe how much space to leave between tabs and space.
 // For laser cutters, I use 0.05, for 3D printers I use 0.375
