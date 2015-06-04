@@ -37,13 +37,20 @@ All of the other build variables are for selecting an individual part to generat
 Scroll a little farther down in the file until you see the comments for ```kerf``` and ```material_thickness``` - these are the most important things to set in the file as they will vary greatly depending on the type of laser and material you are working with.
 
 ```
-  // Kerf is the amount of space removed by a cutting tool. I use it
-  // here to describe how much space to leave between tabs and space.
-  // For laser cutters, I use 0.05, for 3D printers I use 0.375
-  kerf = 0.375;
+// Kerf is the amount of space removed by a cutting tool. I use it
+// here to describe how much space to leave between tabs and space.
+// For laser cutters, I use 0.05, for 3D printers I use 0.375
+kerf = 0.375;
 
-  // How thick is the material? This also is the tab height.
-  material_thickness = 4.75;
+// How thick is the material? This also is the tab height.
+material_thickness = 4.75;
 ```
+
+First, let's measure the material thickness using the calipers: 
+
+1. Make sure they are set to mm mode using the 'mm/inch' toggle switch. 
+2. Close the calipers all the way so the two jaws are touching, and press the 'zero' button to calibrate them.
+3. Now open the jaws and close them around the material you are cutting. The surface height will vary a little, so don't close them too tightly.
+4. Read the value and replace the ```material_thickness``` value in the OpenSCAD file with your value.
 
 
