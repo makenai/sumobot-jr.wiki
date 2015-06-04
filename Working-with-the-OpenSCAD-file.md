@@ -6,8 +6,14 @@ There were several points in the design that interlock and all needed to be chan
 
 ## Generating Laser Cutter Files
 
-What you'll need:
+### What you'll need:
 
 1. Download [OpenSCAD](http://www.openscad.org/) for your platform.
 2. Clone the [SumoBot](https://github.com/makenai/sumobot-jr) repository. Alternatively, just download [sumobot.scad](https://raw.githubusercontent.com/makenai/sumobot-jr/master/3d_print/sumobot.scad).
+
+### Working with OpenSCAD
+
+1. Start OpenSCAD and File -> Open ```sumobot.scad```. You should see something like this:
+
+
 
