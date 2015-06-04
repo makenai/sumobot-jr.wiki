@@ -72,5 +72,5 @@ Once you have those settings down and have changed others things you would like 
 
 ![](http://makenai.github.io/sumobot-jr/assets/sumobot.svg)
 
-You should be able to use this as input for your laser cutter and make many happy robots!
+You should be able to feed this to your laser cutter and make many happy robots!
 
