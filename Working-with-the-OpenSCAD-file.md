@@ -33,6 +33,8 @@ build_side = 0;
 
 All of the other build variables are for selecting an individual part to generate for STL (3D printing export). You can generate those too, but make sure only one of them is selected at a time or everything will overlap.
 
+### Customizing the dimensions for your laser cutter / material
+
 Scroll a little farther down in the file until you see the comments for ```kerf``` and ```material_thickness``` - these are the most important things to set in the file as they will vary greatly depending on the type of laser and material you are working with.
 
 ```javascript
@@ -56,10 +58,19 @@ First, let's measure the material thickness using the calipers:
 
 Next, you'll need to calculate the kerf adjustment - the kerf is the amount of material removed by a cutting tool such as a saw or laser beam.
 
-KERF
+![](http://makenai.github.io/sumobot-jr/assets/laser_kerf.gif)
 
 It can be a little tricky to calculate, so I usually estimate, run it through the laser cutter and adjust. The kerf value you put in will be added as 'padding' to both sides of the generated tabs. If you can measure the difference between the tabs and the tab holes and then halve it, you should be pretty close!
 
 The ```0.05``` kerf value I have in the file by default is for a 2 megawatt industrial laser cutter which is much smaller than most hobby lasers which are 90 watts or so.
 
 If you need to make a lot of kits, it's best to find a local fab shop to laser cut for you. I use [Ramsey and Son](http://rsfab.com/) in Vegas, and it costs me around $5 per kit.
+
+### Exporting the things
+
+Once you have those settings down and have changed others things you would like (sled_width, wheel_diameter, etc) hit F6 or 'Render' one last time. Then in the menu, File -> Export -> Export as SVG (or DXF). You'll get a graphic like this:
+
+![](http://makenai.github.io/sumobot-jr/assets/sumobot.svg)
+
+You should be able to use this as input for your laser cutter and make many happy robots!
+
