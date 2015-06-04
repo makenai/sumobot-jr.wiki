@@ -40,7 +40,7 @@ Scroll a little farther down in the file until you see the comments for ```kerf`
 // Kerf is the amount of space removed by a cutting tool. I use it
 // here to describe how much space to leave between tabs and space.
 // For laser cutters, I use 0.05, for 3D printers I use 0.375
-kerf = 0.375;
+kerf = 0.05;
 
 // How thick is the material? This also is the tab height.
 material_thickness = 4.75;
@@ -48,9 +48,17 @@ material_thickness = 4.75;
 
 First, let's measure the material thickness using the calipers: 
 
-1. Make sure they are set to mm mode using the 'mm/inch' toggle switch. 
+1. Make sure they are set to mm mode using the 'mm/inch' toggle button. 
 2. Close the calipers all the way so the two jaws are touching, and press the 'zero' button to calibrate them.
 3. Now open the jaws and close them around the material you are cutting. The surface height will vary a little, so don't close them too tightly.
 4. Read the value and replace the ```material_thickness``` value in the OpenSCAD file with your value.
 
+Next, you'll need to calculate the kerf adjustment - the kerf is the amount of material removed by a cutting tool such as a saw or laser beam.
 
+KERF
+
+It can be a little tricky to calculate, so I usually estimate, run it through the laser cutter and adjust. The kerf value you put in will be added as 'padding' to both sides of the generated tabs. If you can measure the difference between the tabs and the tab holes and then halve it, you should be pretty close!
+
+The ```0.05``` kerf value I have in the file by default is for a 2 megawatt industrial laser cutter which is much smaller than most hobby lasers which are 90 watts or so.
+
+If you need to make a lot of kits, it's best to find a local fab shop to laser cut for you. I use [Ramsey and Son](http://rsfab.com/) in Vegas, and it costs me around $5 per kit.
