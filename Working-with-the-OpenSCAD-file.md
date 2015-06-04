@@ -10,6 +10,7 @@ There were several points in the design that interlock and all needed to be chan
 
 1. Download [OpenSCAD](http://www.openscad.org/) for your platform.
 2. Clone the [SumoBot](https://github.com/makenai/sumobot-jr) repository. Alternatively, just download [sumobot.scad](https://raw.githubusercontent.com/makenai/sumobot-jr/master/3d_print/sumobot.scad).
+3. [Digital Calipers](http://www.amazon.com/Neiko-01407A-Extra-Large-SAE-Metric-Conversion/dp/B000GSLKIW) for measuring material thickness.
 
 ### Opening the .scad file
 
@@ -31,6 +32,8 @@ build_bottom = 0;
 build_side = 0;
 ```
 
-If you wanted to set 
+All of the other build variables are for selecting an individual part to generate for STL (3D printing export). You can generate those too, but make sure only one of them is selected at a time or everything will overlap.
+
+Scroll a little farther down in the file until you see the comments for ```kerf``` and ```material_thickness``` - these are the most important things to set in the file as they will vary greatly depending on the type of laser and material you are working with.
 
 
